@@ -3,9 +3,9 @@
 
 A free alternative to [Obsidian Publish](https://obsidian.md/publish). Converts your Obsidian vault into a static site using [Zola](https://www.getzola.org/) and deploys to [Netlify](https://www.netlify.com/).
 
-**Live demo:** [https://swe.auspham.dev/](https://swe.auspham.dev/)
+**Live demo:** [https://old-swe-notes-auspham.netlify.app/](https://old-swe-notes-auspham.netlify.app/)
 
-**Feature demo:** [Java Concurrency in Practice — Chapter 05](https://swe.auspham.dev/docs/java-concurrency-in-practice/chapter-05-building-block/) (showcases callouts, code blocks, navigation, TOC, and graph)
+**Feature demo:** [Java Concurrency in Practice — Chapter 05](https://old-swe-notes-auspham.netlify.app/docs/programming/java/java-concurrency-in-practice/chapter-05-building-block/) (showcases callouts, code blocks, navigation, TOC, and graph)
 
 ## Features
 
